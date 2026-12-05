@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON TETRIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header class="header">
+            <div>
+                <h1>NEON <span>TETRIS</span></h1>
+                <p>CLASSIC GAME • NEW EXPERIENCE</p>
+            </div>
+            <div class="status" id="status">ГОТОВ К ИГРЕ</div>
+        </header>
+
+        <main class="game-layout">
+
+            <section class="panel left-panel">
+                <h2>СТАТИСТИКА</h2>
+
+                <div class="info-box">
+                    <span>СЧЁТ</span>
+                    <strong id="score">0</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>РЕКОРД</span>
+                    <strong id="high-score">0</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>УРОВЕНЬ</span>
+                    <strong id="level">1</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>ЛИНИИ</span>
+                    <strong id="lines">0</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>КОМБО</span>
+                    <strong id="combo">0</strong>
+                </div>
+            </section>
+
+            <section class="board-section">
+                <div class="board-wrapper">
+                    <div class="game-board" id="game-board"></div>
+
+                    <div class="overlay" id="overlay">
+                        <h2 id="overlay-title">NEON TETRIS</h2>
+                        <p id="overlay-text">Нажми «Начать игру»</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel right-panel">
+
+                <h2>СЛЕДУЮЩАЯ ФИГУРА</h2>
+                <div class="preview-box" id="next-piece"></div>
+
+                <h2>УПРАВЛЕНИЕ</h2>
+                <div class="controls">
+                    <p>← → — движение</p>
+                    <p>↑ — поворот</p>
+                    <p>↓ — ускорить</p>
+                    <p>Пробел — сбросить вниз</p>
+                    <p>C — сохранить фигуру</p>
+                </div>
+
+                <div class="game-buttons">
+                    <button id="start-btn">▶ НАЧАТЬ</button>
+                    <button id="pause-btn">Ⅱ ПАУЗА</button>
+                    <button id="restart-btn">↻ ЗАНОВО</button>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>NEON TETRIS © 2026 | CREATED WITH HTML, CSS & JAVASCRIPT</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
